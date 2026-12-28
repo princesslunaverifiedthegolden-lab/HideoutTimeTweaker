@@ -32,5 +32,8 @@ Open an issue with the build errors, or `BepInEx/LogOutput.log` and the server l
 ## Credits
 [SkinService](https://github.com/Avehulian/SkinService) was used as a reference for how SPT 5 mods are set up.
 
+## Disclaimer
+THIS IS A MOD FOR SPT AND HAS ZERO CONNECTION TO THE EFT LIVE BUILD OR BSG THEMSELVES. DO NOT TRY AND USE THIS ON LIVE BUILDS IT WILL NOT WORK.
+
 ## License
 MIT, see [LICENSE](LICENSE).
