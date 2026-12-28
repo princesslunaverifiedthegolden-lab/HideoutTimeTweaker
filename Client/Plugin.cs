@@ -16,7 +16,7 @@ namespace HideoutTimeTweaker.Client
         public Action<ConfigEntryBase> CustomDrawer;
     }
 
-    [BepInPlugin("com.hideouttimetweaker.client", "Hideout Time Tweaker", "1.1.0")]
+    [BepInPlugin("com.hideouttimetweaker", "Hideout Time Tweaker", "1.1.0")]
     [BepInDependency("com.sptushonka.core")]
     public sealed class Plugin : BasePlugin
     {
