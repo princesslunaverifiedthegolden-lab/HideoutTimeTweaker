@@ -23,7 +23,7 @@ namespace HideoutTimeTweaker.Server
 {
     public record ModMetadata : IModMetadata
     {
-        public string ModGuid { get; init; } = "com.hideouttimetweaker.server";
+        public string ModGuid { get; init; } = "com.hideouttimetweaker";
         public string Name { get; init; } = "HideoutTimeTweaker";
         public string Author { get; init; } = "you";
         public List<string>? Contributors { get; init; }
