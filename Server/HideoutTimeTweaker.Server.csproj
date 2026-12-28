@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>HideoutTimeTweaker.Server</AssemblyName>
+    <Version>1.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- If restore cannot find 5.0.1, change these three to 5.0.0 -->
+    <PackageReference Include="SPTushonka.Common" Version="5.0.1" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="SPTushonka.DI" Version="5.0.1" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="SPTushonka.Server.Core" Version="5.0.1" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="SemanticVersioning" Version="3.0.0" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>
